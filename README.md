@@ -145,4 +145,4 @@ These came out of testing and should be fixed or understood before relying on th
 
 ---
 
-*Author: ______________ &nbsp;|&nbsp; Tested on: DESKTOP-I2B5D3I (Windows 11 Pro) &nbsp;|&nbsp; Date: 02 December 2026*
+*Author: Charles Obute &nbsp;|&nbsp; Tested on: DESKTOP-I2B5D3I (Windows 11 Pro) &nbsp;|&nbsp; Date: 02 December 2026*
