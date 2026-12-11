@@ -83,7 +83,7 @@ A master dashboard that combines the checks above into one menu:
 | 7 | `.\Windows-Event-Log-Brute-Force-Detector` | Queries the Security log for Event ID 4625 and reports recent failed logons. |
 | 8 | Launch the **Organization System Administrator Dashboard** | Menu with the audit, network, services, remote, HTML-report and log options described above. |
 
-### 3.4 How each part works (summary)
+### 3.4 How each part works
 
 - **Port-to-process mapping:** combines `netstat -ano` output (local address, port, PID) with the process list (`tasklist`) so each PID is translated into a process name.
 - **Active connections:** filters `netstat -ano` for `ESTABLISHED` entries.
@@ -145,4 +145,4 @@ These came out of testing and should be fixed or understood before relying on th
 
 ---
 
-*Author: Charles Obute &nbsp;|&nbsp; Tested on: DESKTOP-I2B5D3I (Windows 11 Pro) &nbsp;|&nbsp; Date: 02 December 2026*
+
